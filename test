@@ -1,0 +1,36 @@
+#1. Leap Year #
+
+year = input("Enter a year between 1 and 3199: ")
+year = int(year)
+
+def my_function(year):
+    if year % 4 == 0:
+      if year % 100 == 0:
+        if year % 400 == 0:
+          print("its a leap year")
+        else:
+
+          print("its not a leap year")
+
+      else:
+
+        print("its not a leap year")
+
+    else:
+
+      print("its not a leap year")
+
+my_function(year)
+
+
+#2. guessing game #
+guess = ""
+answer = ["Denmark", "Sweden"]
+
+while(guess not in answer):
+  guess = input("Which of the following countries can be considered Scandinavian?\nLatvia\nDenmark\nFinland\nThe Netherlands\nSweden\n-")
+  if(guess in answer):
+    print("*good job*")
+  else:
+    print("*Try again*")
+
